@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FDC703" />
+  <meta name="description" content="Share your interest in KidsPreneur 2026 — a little business experience for little big dreamers." />
+  <title>KidsPreneur | Expression of Interest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --yellow:#FDC703; --navy:#03275D; --sky:#7FDCF1; --pink:#E50861;
+      --orange:#F95B03; --green:#079305; --blue:#0253C3; --teal:#0393A0;
+      --white:#FFFFFF; --cream:#F3F1E9; --ink:#101820;
+      --muted:#5B6B7C; --line:#DCE5EC; --shadow:0 14px 40px rgba(3,39,93,.10);
+      --radius:26px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:20px}
+    body{margin:0;background:var(--cream);color:var(--navy);font-family:"Nunito",sans-serif;overflow-x:hidden}
+    button,input,textarea{font:inherit}
+    button{cursor:pointer}
+    a{color:inherit}
+    .page{width:min(100% - 32px,1020px);margin:auto}
+    .hero-wrap{position:relative;overflow:hidden;background:var(--yellow);padding:22px 0 54px;border-radius:0 0 42px 42px}
+    .hero-wrap:before,.hero-wrap:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+    .hero-wrap:before{width:240px;height:240px;background:rgba(255,255,255,.22);top:-110px;right:-55px}
+    .hero-wrap:after{width:150px;height:150px;border:22px solid rgba(3,39,93,.08);bottom:-92px;left:-40px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:1}
+    .logo{width:190px;max-width:54vw;height:auto;display:block}
+    .top-pill{background:var(--white);border:2px solid var(--navy);border-radius:999px;padding:8px 13px;font-size:.72rem;font-weight:900;letter-spacing:.07em}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:26px;padding-top:34px;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:2px solid var(--navy);border-radius:999px;padding:8px 13px;font-size:.72rem;font-weight:900;letter-spacing:.09em}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:700 clamp(2.45rem,6vw,4.65rem)/.98 "Fredoka",sans-serif;letter-spacing:-.035em;margin:18px 0 15px;max-width:650px}
+    h1 span{color:var(--pink);text-shadow:2px 2px 0 var(--navy)}
+    .hero-copy{font-size:1.05rem;line-height:1.65;max-width:530px;font-weight:800}
+    .event-card{background:var(--navy);color:white;border-radius:22px;padding:18px 20px;margin:22px 0;box-shadow:7px 7px 0 rgba(3,39,93,.15);max-width:490px}
+    .event-row{display:flex;align-items:flex-start;gap:12px;padding:8px 0;font-weight:800;line-height:1.4}
+    .event-row + .event-row{border-top:1px solid rgba(255,255,255,.18)}
+    .event-icon{width:34px;height:34px;display:grid;place-items:center;flex:0 0 34px;background:var(--yellow);color:var(--navy);border-radius:12px;font-size:1.1rem}
+    .event-row small{display:block;color:#BFEFF8;font-size:.68rem;letter-spacing:.1em;margin-bottom:2px}
+    .primary-btn,.secondary-btn,.outline-btn{border:0;border-radius:999px;padding:15px 23px;font-weight:1000;letter-spacing:.025em;transition:transform .18s,box-shadow .18s,background .18s}
+    .primary-btn{background:var(--pink);color:white;box-shadow:0 5px 0 #A90048}
+    .primary-btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #A90048}
+    .primary-btn:active,.secondary-btn:active,.outline-btn:active{transform:scale(.98)}
+    .secondary-btn{background:var(--yellow);color:var(--navy);box-shadow:0 4px 0 #D59F00}
+    .outline-btn{background:white;color:var(--navy);border:2px solid var(--navy)}
+    .hero-art{position:relative;min-height:330px;display:grid;place-items:center}
+    .art-blob{position:absolute;width:min(100%,390px);aspect-ratio:1;background:var(--sky);border:4px solid var(--navy);border-radius:48% 52% 43% 57% / 48% 43% 57% 52%;transform:rotate(-5deg)}
+    .market-svg{width:min(100%,420px);position:relative;z-index:1;filter:drop-shadow(0 8px 0 rgba(3,39,93,.10));animation:float 4.5s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    .spark{position:absolute;font-size:2rem;color:var(--pink);animation:twinkle 2.8s ease-in-out infinite}
+    .spark.s1{top:10%;left:7%}.spark.s2{right:4%;top:22%;animation-delay:.7s}.spark.s3{bottom:10%;left:14%;animation-delay:1.3s}
+    @keyframes twinkle{50%{transform:rotate(20deg) scale(1.2)}}
+    .intro{padding:48px 0 20px}
+    .intro-card{background:var(--white);border:2px solid var(--navy);border-radius:var(--radius);padding:25px 28px;box-shadow:var(--shadow);display:grid;grid-template-columns:70px 1fr;gap:18px;align-items:start}
+    .intro-icon{width:64px;height:64px;border-radius:20px;background:var(--sky);display:grid;place-items:center;font-size:2rem}
+    .section-kicker{font-size:.7rem;font-weight:1000;letter-spacing:.12em;color:var(--pink);margin-bottom:7px}
+    h2{font:700 clamp(1.65rem,4vw,2.35rem)/1.1 "Fredoka",sans-serif;margin-bottom:10px}
+    .intro-card p{line-height:1.7;margin:0;color:#31445A;font-weight:700}
+    .form-section{padding:34px 0 65px}
+    .form-shell{background:white;border:2px solid var(--navy);border-radius:32px;box-shadow:var(--shadow);overflow:hidden}
+    .form-head{padding:26px 28px 20px;background:#EAFBFE;border-bottom:1px solid var(--line)}
+    .form-head p{margin:0;color:#53677A;font-weight:700}
+    .progress{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}
+    .progress-step{display:flex;align-items:center;gap:8px;color:#7B8998;font-size:.72rem;font-weight:1000;letter-spacing:.03em}
+    .progress-step .num{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#DDE7ED;color:#526477;flex:0 0 29px}
+    .progress-step.active{color:var(--navy)}
+    .progress-step.active .num{background:var(--yellow);color:var(--navy);outline:2px solid var(--navy)}
+    .progress-step.done .num{background:var(--green);color:white}
+    .progress-line{height:5px;background:#DDE7ED;border-radius:99px;margin-top:12px;overflow:hidden}
+    .progress-fill{height:100%;width:33.333%;background:var(--pink);border-radius:99px;transition:width .35s}
+    .form-body{padding:30px 30px 26px}
+    .step{display:none;animation:stepIn .28s ease}
+    .step.active{display:block}
+    @keyframes stepIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .step-intro{margin-bottom:25px}
+    .step-intro p{margin:0;color:#627487;font-weight:700}
+    .field{margin:0 0 21px}
+    .field label,.field legend{display:block;font-weight:1000;margin-bottom:8px;color:var(--navy)}
+    .field label small{font-weight:700;color:#718195}
+    .input,.textarea{width:100%;border:2px solid #D8E3EA;border-radius:15px;padding:14px 15px;background:#FBFDFE;color:var(--navy);outline:none;transition:border .2s,box-shadow .2s}
+    .input:focus,.textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(2,83,195,.10)}
+    .input::placeholder,.textarea::placeholder{color:#A1AFBB}
+    .textarea{min-height:105px;resize:vertical}
+    fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}
+    .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .choice{position:relative;display:flex;align-items:center;gap:10px;min-height:58px;padding:12px 14px;border:2px solid #DCE5EC;border-radius:16px;background:#FBFDFE;text-align:left;color:var(--navy);font-weight:900;transition:.18s}
+    .choice input{position:absolute;opacity:0;pointer-events:none}
+    .choice .choice-icon{width:29px;height:29px;border-radius:10px;background:#EAF3F7;display:grid;place-items:center;flex:0 0 29px}
+    .choice .check{margin-left:auto;opacity:0;color:var(--green);font-size:1.15rem}
+    .choice.selected{border-color:var(--blue);background:#EAF5FF;box-shadow:0 0 0 2px rgba(2,83,195,.10)}
+    .choice.selected .check{opacity:1}
+    .choice:focus-within{outline:3px solid rgba(2,83,195,.18)}
+    .age-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .age-options .choice{justify-content:center;min-height:64px;text-align:center}
+    .business-options{grid-template-columns:1fr}
+    .business-options .choice{align-items:flex-start;padding:15px}
+    .choice-copy{display:block;line-height:1.35}
+    .choice-copy strong{display:block;font-size:.88rem;margin-bottom:4px}
+    .choice-copy small{display:block;font-size:.78rem;line-height:1.45;color:#617387;font-weight:700}
+    .chips{display:flex;flex-wrap:wrap;gap:9px}
+    .chip{border:2px solid #DCE5EC;border-radius:999px;background:#FBFDFE;padding:10px 14px;font-weight:900;color:var(--navy);font-size:.84rem;transition:.18s}
+    .chip.selected{background:#E2F8E7;border-color:var(--green);color:#075F12}
+    .chip .tick{display:none;margin-left:5px}
+    .chip.selected .tick{display:inline}
+    .hint{font-size:.78rem;color:#718195;font-weight:700;margin:7px 0 0}
+    .error{color:#B00045;font-size:.8rem;font-weight:900;margin:7px 0 0;min-height:0}
+    .field.invalid .input,.field.invalid .textarea{border-color:var(--pink);background:#FFF7FA}
+    .nav-row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
+    .nav-row button{min-width:130px}
+    .review-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .review-card{background:#F7FBFD;border:1px solid #DDE9EF;border-radius:17px;padding:15px}
+    .review-card h3{font:700 1.05rem "Fredoka",sans-serif;margin:0 0 10px;color:var(--pink)}
+    .review-item{font-size:.84rem;line-height:1.5;margin:6px 0;color:#526477;overflow-wrap:anywhere}
+    .review-item strong{color:var(--navy)}
+    .consent{display:flex;align-items:flex-start;gap:11px;background:#FFF9DD;border:1px solid #F2D66B;border-radius:15px;padding:14px;margin:20px 0}
+    .consent input{width:20px;height:20px;accent-color:var(--green);flex:0 0 20px;margin-top:2px}
+    .consent label{font-size:.84rem;line-height:1.5;font-weight:800}
+    .submit-area{text-align:center;background:#FFF4F8;border-radius:20px;padding:20px}
+    .submit-area .primary-btn{width:100%;max-width:360px;font-size:1rem}
+    .submit-area p{font-size:.78rem;color:#68798A;font-weight:700;margin:12px 0 0}
+    .handoff{display:none;text-align:center;padding:38px 28px 42px;animation:stepIn .3s ease}
+    .handoff.active{display:block}
+    .handoff-emoji{font-size:3.2rem;margin-bottom:10px}
+    .handoff p{color:#5C7082;line-height:1.65;font-weight:700;max-width:560px;margin:0 auto 20px}
+    .wa-number{font-weight:1000;color:var(--navy);margin:12px 0}
+    .handoff-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .thankyou{display:none;text-align:center;padding:42px 28px}
+    .thankyou.active{display:block}
+    .thankyou .big{font-size:3.5rem}
+    .partners{padding:20px 0 44px}
+    .partner-panel{background:#FFFFFF;color:var(--navy);border:2px solid rgba(3,39,93,.10);border-radius:28px;padding:30px 26px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+    .partner{text-align:center;padding:12px 18px;min-width:0}
+    .partner + .partner{border-left:1px solid #DCE5EC}
+    .partner-label{font-size:.68rem;font-weight:1000;letter-spacing:.12em;color:var(--teal);margin-bottom:18px;line-height:1.4}
+    .partner-logo{display:block;object-fit:contain;margin:0 auto;background:transparent;border:0;border-radius:0;padding:0}
+    .logo-sakar{width:min(100%,270px);height:112px}
+    .logo-activity{width:126px;height:112px}
+    .partner-name{font:700 1.05rem/1.15 "Fredoka",sans-serif;letter-spacing:.015em;margin-top:4px;color:var(--navy)}
+    .partner-byline{font-size:.72rem;font-weight:1000;letter-spacing:.09em;color:#60758A;margin-top:5px}
+    .footer-brand{text-align:center;padding:30px 0 42px}
+    .footer-brand img{width:180px;max-width:55vw;height:auto}
+    .footer-brand p{font-weight:900;line-height:1.5;margin:10px 0 0}
+    .footer-brand small{display:block;color:#66798B;font-weight:800;margin-top:8px}
+    .fineprint{font-size:.72rem;color:#748496;margin-top:18px}
+    .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:white;border-radius:999px;padding:12px 18px;font-size:.82rem;font-weight:900;box-shadow:var(--shadow);z-index:20;transition:.25s;max-width:calc(100% - 30px);text-align:center}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    .back-top{display:inline-flex;margin-top:18px;text-decoration:none;font-weight:1000;color:var(--blue)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:720px){
+      .page{width:min(100% - 24px,600px)}
+      .hero-wrap{padding-top:16px;border-radius:0 0 30px 30px}
+      .top-pill{font-size:.62rem;padding:7px 10px}
+      .hero-grid{grid-template-columns:1fr;gap:2px;padding-top:27px}
+      h1{font-size:clamp(2.55rem,12vw,3.65rem);max-width:570px}
+      .hero-copy{font-size:.98rem}
+      .hero-art{min-height:240px;margin-top:5px}
+      .art-blob{width:260px}
+      .market-svg{width:min(100%,310px)}
+      .intro{padding-top:30px}
+      .intro-card{grid-template-columns:1fr;padding:20px;gap:12px}
+      .intro-icon{width:52px;height:52px;font-size:1.6rem}
+      .form-section{padding-top:22px}
+      .form-head{padding:22px 18px 17px}
+      .form-body{padding:24px 18px 20px}
+      .progress-step{font-size:.58rem;gap:5px;flex-direction:column;align-items:flex-start}
+      .progress-step .num{width:26px;height:26px;flex-basis:26px}
+      .options{grid-template-columns:1fr}
+      .age-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .review-grid{grid-template-columns:1fr}
+      .nav-row button{min-width:0;flex:1;padding:14px 12px}
+      .partner-panel{grid-template-columns:1fr;padding:20px 16px;gap:8px}
+      .partner + .partner{border-left:0;border-top:1px solid #DCE5EC;padding-top:24px}
+      .logo-sakar{height:100px}
+      .logo-activity{height:105px}
+      .handoff{padding:32px 18px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-wrap" id="top">
+    <div class="page">
+      <div class="topbar">
+        <img class="logo" src="https://res.cloudinary.com/dstoe6rmq/image/upload/v1796366281/Colorful_Kids_Entrepreneur_Logo_sionqq.svg" alt="KidsPreneur — Encourage the Entrepreneur in Your Kids">
+        <span class="top-pill">PARENT EXPRESSION OF INTEREST</span>
+      </div>
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">✦ A LITTLE OPPORTUNITY. A BIG EXPERIENCE.</div>
+          <h1>SOUNDS INTERESTING?<br><span>LET'S GET YOUR</span><br>LITTLE ENTREPRENEUR STARTED!</h1>
+          <p class="hero-copy">Thinking your child would love to run a business stall for a day? We'd love to hear from you!</p>
+          <div class="event-card" aria-label="Event information">
+            <div class="event-row"><span class="event-icon">📅</span><span><small>WHEN</small>25 DECEMBER 2026 · FRIDAY</span></div>
+            <div class="event-row"><span class="event-icon">⏰</span><span><small>TIME</small>11:00 AM – 5:00 PM</span></div>
+            <div class="event-row"><span class="event-icon">📍</span><span><small>WHERE</small>IDEAL GRAND, HOWRAH LAWN AREA</span></div>
+          </div>
+          <button class="primary-btn" type="button" id="startBtn">LET'S GET STARTED! <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a child running a colourful market stall">
+          <div class="art-blob"></div><span class="spark s1">✦</span><span class="spark s2">★</span><span class="spark s3">✧</span>
+          <svg class="market-svg" viewBox="0 0 440 350" role="img" aria-label="A cheerful child entrepreneur at a market stall">
+            <path d="M53 291h334" stroke="#03275D" stroke-width="8" stroke-linecap="round"/>
+            <rect x="79" y="145" width="282" height="145" rx="13" fill="#fff" stroke="#03275D" stroke-width="7"/>
+            <path d="M66 144h308l-22-76H88z" fill="#E50861" stroke="#03275D" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M91 68l22 76h45l-10-76zm113 0v76h45V68zm91 0l-10 76h45l22-76z" fill="#FDC703"/>
+            <path d="M79 145h282" stroke="#03275D" stroke-width="7"/>
+            <rect x="101" y="174" width="98" height="72" rx="8" fill="#7FDCF1" stroke="#03275D" stroke-width="5"/>
+            <rect x="213" y="174" width="125" height="72" rx="8" fill="#F3F1E9" stroke="#03275D" stroke-width="5"/>
+            <path d="M225 194h100M225 211h77M225 228h88" stroke="#0393A0" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="150" cy="111" r="40" fill="#F4B98D" stroke="#03275D" stroke-width="6"/>
+            <path d="M112 105q8-50 48-40 31 7 31 39-20-15-40-13-18 2-39 14" fill="#03275D"/>
+            <circle cx="137" cy="113" r="4" fill="#03275D"/><circle cx="164" cy="113" r="4" fill="#03275D"/>
+            <path d="M141 130q10 10 21 0" fill="none" stroke="#03275D" stroke-width="4" stroke-linecap="round"/>
+            <path d="M119 151q31-23 62 0l15 42h-92z" fill="#079305" stroke="#03275D" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M125 182l-25 28M179 181l24 24" stroke="#F4B98D" stroke-width="13" stroke-linecap="round"/>
+            <circle cx="99" cy="211" r="8" fill="#F4B98D" stroke="#03275D" stroke-width="4"/>
+            <circle cx="205" cy="207" r="8" fill="#F4B98D" stroke="#03275D" stroke-width="4"/>
+            <path d="M270 157v-27q0-12 12-12t12 12v27" fill="#FDC703" stroke="#03275D" stroke-width="5"/>
+            <path d="M278 117q4-22 15-27" stroke="#03275D" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle cx="300" cy="87" r="12" fill="#F95B03" stroke="#03275D" stroke-width="4"/>
+            <path d="M315 163l17-17 17 17-17 17z" fill="#FDC703" stroke="#03275D" stroke-width="4"/>
+            <path d="M326 163h12" stroke="#03275D" stroke-width="3"/>
+            <path d="M85 292v20m270-20v20" stroke="#03275D" stroke-width="8" stroke-linecap="round"/>
+            <path d="M59 315h322" stroke="#03275D" stroke-width="8" stroke-linecap="round"/>
+            <path d="M45 52l8-14 8 14 14 8-14 8-8 14-8-14-14-8z" fill="#E50861" stroke="#03275D" stroke-width="3"/>
+            <path d="M375 42l5-10 5 10 10 5-10 5-5 10-5-10-10-5z" fill="#079305" stroke="#03275D" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro page">
+      <div class="intro-card">
+        <div class="intro-icon" aria-hidden="true">💡</div>
+        <div>
+          <div class="section-kicker">A LITTLE BUSINESS EXPERIENCE FOR LITTLE BIG DREAMERS!</div>
+          <h2>Big ideas can start small.</h2>
+          <p>At KidsPreneur, children get the opportunity to operate their own little business stalls, showcase products, interact with customers and experience real buying and selling. Parents can bring products from their own businesses or select suitable products for their children's stalls. We'll also have special finance sessions led by CFOs from renowned companies, explaining the basics of money and finance in simple, child-friendly language. Now, let's find out a little about your young entrepreneur!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section page" id="questionnaire">
+      <div class="form-shell">
+        <div class="form-head" id="formHead">
+          <div class="section-kicker">LET'S GET TO KNOW YOU</div>
+          <h2>Your KidsPreneur interest form</h2>
+          <p>Just a few quick questions. This usually takes about 1–2 minutes.</p>
+          <div class="progress" aria-label="Form progress">
+            <div class="progress-step active" data-progress="0"><span class="num">1</span><span>ABOUT YOU</span></div>
+            <div class="progress-step" data-progress="1"><span class="num">2</span><span>YOUR CHILD</span></div>
+            <div class="progress-step" data-progress="2"><span class="num">3</span><span>BUSINESS IDEA</span></div>
+          </div>
+          <div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+
+        <form id="interestForm" novalidate>
+          <div class="form-body" id="formBody">
+            <section class="step active" data-step="0">
+              <div class="step-intro"><div class="section-kicker">STEP 1 OF 3</div><h2>FIRST, A LITTLE ABOUT YOU!</h2><p>We'd love to know which wonderful parent we're speaking with!</p></div>
+              <div class="field" id="parentNameField">
+                <label for="parentName">What's your name?</label>
+                <input class="input" id="parentName" name="parentName" type="text" autocomplete="name" placeholder="Your name here..." required maxlength="100">
+                <p class="error" aria-live="polite"></p>
+              </div>
+              <div class="field" id="phoneField">
+                <label for="parentPhone">What's the best WhatsApp number to reach you?</label>
+                <input class="input" id="parentPhone" name="parentPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required maxlength="18">
+                <p class="hint">Indian mobile number. You can include +91 if you like.</p>
+                <p class="error" aria-live="polite"></p>
+              </div>
+              <div class="field" id="emailField">
+                <label for="parentEmail">Your email address? <small>(Optional)</small></label>
+                <input class="input" id="parentEmail" name="parentEmail" type="email" autocomplete="email" placeholder="Only if you'd like to share it..." maxlength="120">
+                <p class="error" aria-live="polite"></p>
+              </div>
+              <div class="nav-row"><span></span><button class="secondary-btn" type="button" data-next>NEXT UP! →</button></div>
+            </section>
+
+            <section class="step" data-step="1">
+              <div class="step-intro"><div class="section-kicker">STEP 2 OF 3</div><h2>NOW, LET'S MEET OUR LITTLE ENTREPRENEUR!</h2><p>Who's going to take charge of that little business stall?</p></div>
+              <div class="field" id="childNameField">
+                <label for="childName">What's your child's name?</label>
+                <input class="input" id="childName" name="childName" type="text" placeholder="What do we call your little star?" required maxlength="50">
+                <p class="hint">First name or nickname is perfect.</p><p class="error" aria-live="polite"></p>
+              </div>
+              <fieldset class="field" id="ageField">
+                <legend>How old is your child?</legend>
+                <div class="options age-options" data-radio-group="age">
+                  <label class="choice"><input type="radio" name="age" value="4–6 years"><span>🌱 4–6 years</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="age" value="7–9 years"><span>🚀 7–9 years</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="age" value="10–12 years"><span>💡 10–12 years</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="age" value="13–15 years"><span>⭐ 13–15 years</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="age" value="16–17 years"><span>🏆 16–17 years</span><span class="check">✓</span></label>
+                </div><p class="error" aria-live="polite"></p>
+              </fieldset>
+              <fieldset class="field" id="childrenCountField">
+                <legend>How many children might participate from your family?</legend>
+                <div class="options" data-radio-group="childrenCount">
+                  <label class="choice"><input type="radio" name="childrenCount" value="1"><span>👧 1</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="childrenCount" value="2"><span>👧👦 2</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="childrenCount" value="3"><span>🎈 3</span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="childrenCount" value="4 or more"><span>🎉 4 or more</span><span class="check">✓</span></label>
+                </div><p class="error" aria-live="polite"></p>
+              </fieldset>
+              <div class="nav-row"><button class="outline-btn" type="button" data-back>← BACK</button><button class="secondary-btn" type="button" data-next>LET'S CONTINUE! →</button></div>
+            </section>
+
+            <section class="step" data-step="2">
+              <div class="step-intro"><div class="section-kicker">STEP 3 OF 3</div><h2>WHAT KIND OF LITTLE BUSINESS ARE WE THINKING ABOUT?</h2><p>Don't worry! You don't need to have everything figured out yet. Let's explore!</p></div>
+              <fieldset class="field" id="arrangementField">
+                <legend>How are you thinking of arranging products for your child's stall?</legend>
+                <div class="options business-options" data-radio-group="arrangement">
+                  <label class="choice"><input type="radio" name="arrangement" value="Our family business"><span class="choice-icon">🏪</span><span class="choice-copy"><strong>A. OUR FAMILY BUSINESS</strong><small>We already have products through our family business that our child could showcase and sell.</small></span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="arrangement" value="We'll select products"><span class="choice-icon">🛍️</span><span class="choice-copy"><strong>B. WE'LL SELECT PRODUCTS</strong><small>We'll select suitable products from a shop or supplier specifically for our child's stall.</small></span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="arrangement" value="Still exploring"><span class="choice-icon">💭</span><span class="choice-copy"><strong>C. STILL EXPLORING</strong><small>We're interested, but we'd like to understand the possibilities first.</small></span><span class="check">✓</span></label>
+                </div><p class="error" aria-live="polite"></p>
+              </fieldset>
+              <fieldset class="field" id="categoriesField">
+                <legend>What kind of products or business categories interest you?</legend>
+                <div class="chips" id="categoryChips">
+                  <button type="button" class="chip" data-category="Food & Beverages">🍪 Food & Beverages <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Clothing & Accessories">👕 Clothing & Accessories <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Toys & Games">🧸 Toys & Games <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Art & Craft Products">🎨 Art & Craft Products <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Gifts & Merchandise">🎁 Gifts & Merchandise <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Books & Stationery">📚 Books & Stationery <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Home & Lifestyle Products">🏡 Home & Lifestyle Products <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Beauty & Personal Accessories">✨ Beauty & Personal Accessories <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Other">➕ Other <span class="tick">✓</span></button>
+                  <button type="button" class="chip" data-category="Not Decided Yet">🤔 Not Decided Yet <span class="tick">✓</span></button>
+                </div>
+                <div class="field" id="otherField" hidden style="margin-top:13px;margin-bottom:0">
+                  <label for="otherCategory">Anything else in mind? <small>(Optional)</small></label>
+                  <input class="input" id="otherCategory" type="text" placeholder="Tell us what you're thinking..." maxlength="100">
+                </div>
+                <p class="hint">Choose as many as you like. This is just to help us understand your interests.</p>
+              </fieldset>
+              <fieldset class="field" id="interestField">
+                <legend>Are you interested in exploring a stall for your child?</legend>
+                <div class="options business-options" data-radio-group="stallInterest">
+                  <label class="choice"><input type="radio" name="stallInterest" value="YES! Sounds exciting!"><span class="choice-icon">🎉</span><span class="choice-copy"><strong>YES! SOUNDS EXCITING!</strong></span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="stallInterest" value="Maybe. I'd like to know more."><span class="choice-icon">🙋</span><span class="choice-copy"><strong>MAYBE. I'D LIKE TO KNOW MORE.</strong></span><span class="check">✓</span></label>
+                  <label class="choice"><input type="radio" name="stallInterest" value="Just exploring for now."><span class="choice-icon">🌈</span><span class="choice-copy"><strong>JUST EXPLORING FOR NOW.</strong></span><span class="check">✓</span></label>
+                </div><p class="error" aria-live="polite"></p>
+              </fieldset>
+              <div class="field">
+                <label for="extraMessage">Anything else you'd like us to know? <small>(Optional)</small></label>
+                <textarea class="textarea" id="extraMessage" placeholder="Tell us a little about your idea, business or anything you'd like to ask..." maxlength="700"></textarea>
+              </div>
+              <div class="nav-row"><button class="outline-btn" type="button" data-back>← BACK</button><button class="secondary-btn" type="button" id="reviewBtn">REVIEW MY ANSWERS →</button></div>
+            </section>
+
+            <section class="step" data-step="3">
+              <div class="step-intro"><div class="section-kicker">ONE LAST LOOK</div><h2>LOOKS GOOD?</h2><p>Here's what you've shared with us! You can go back and edit anything.</p></div>
+              <div class="review-grid" id="reviewGrid"></div>
+              <div class="consent">
+                <input type="checkbox" id="consent" required>
+                <label for="consent">I agree to share these details with the KidsPreneur organising team so they can contact me regarding the event and my expression of interest.</label>
+              </div>
+              <div class="error" id="consentError" aria-live="polite"></div>
+              <div class="submit-area">
+                <button class="primary-btn" type="button" id="submitBtn">SEND MY INTEREST! <span aria-hidden="true">→</span></button>
+                <p>WhatsApp will open with your answers ready. Please review the message and tap Send there.</p>
+              </div>
+              <div class="nav-row"><button class="outline-btn" type="button" data-back>← EDIT MY ANSWERS</button><span></span></div>
+            </section>
+          </div>
+        </form>
+
+        <section class="handoff" id="handoff" aria-live="polite">
+          <div class="handoff-emoji">🚀💛</div>
+          <div class="section-kicker">YOUR LITTLE ENTREPRENEUR'S JOURNEY IS TAKING SHAPE!</div>
+          <h2>You're one little step away!</h2>
+          <p>We're opening WhatsApp so you can send your details to our team. Please review the pre-filled message and tap <strong>Send</strong> in WhatsApp. Your expression of interest is not a confirmed stall booking.</p>
+          <button class="primary-btn" type="button" id="openWhatsAppBtn">OPEN WHATSAPP &amp; SEND ↗</button>
+          <div class="wa-number">Organiser WhatsApp: +91 88887 66666</div>
+          <div class="handoff-actions">
+            <button class="outline-btn" type="button" id="copyMessageBtn">COPY MESSAGE</button>
+            <button class="outline-btn" type="button" id="retryWhatsAppBtn">RETRY WHATSAPP</button>
+            <button class="outline-btn" type="button" id="sentMessageBtn">I'VE SENT MY MESSAGE ✓</button>
+            <button class="outline-btn" type="button" id="editAfterHandoffBtn">EDIT ANSWERS</button>
+          </div>
+          <p class="fineprint">If WhatsApp doesn't open automatically, copy the message and send it to the organiser number above.</p>
+        </section>
+
+        <section class="thankyou" id="thankyou" aria-live="polite">
+          <div class="big">🎉🛍️⭐</div>
+          <div class="section-kicker">A BIG LITTLE STEP!</div>
+          <h2>THANK YOU, LITTLE ENTREPRENEUR'S PARENT!</h2>
+          <p>You've taken the first step towards something exciting!</p>
+          <p><strong>Please remember to press Send in WhatsApp</strong> to share your answers with our organising team. Once your message is sent, our team will get in touch with you soon.</p>
+          <p class="fineprint">This is an expression of interest only, not a confirmed stall booking or participation approval.</p>
+          <a class="back-top" href="#top">↑ BACK TO TOP</a>
+        </section>
+      </div>
+    </section>
+
+    <section class="partners page">
+      <div class="partner-panel">
+        <div class="partner partner-primary">
+          <div class="partner-label">BROUGHT TO YOU BY</div>
+          <img class="partner-logo logo-sakar" src="https://res.cloudinary.com/dstoe6rmq/image/upload/v1796366656/dr_sakar_jalan_logo_transparent_1_k2nzmo.svg" alt="Dr. Sakar Jalan">
+        </div>
+        <div class="partner partner-secondary">
+          <div class="partner-label">IN ASSOCIATION WITH &amp; CO-PRESENTED BY</div>
+          <img class="partner-logo logo-activity" src="https://res.cloudinary.com/dstoe6rmq/image/upload/v1796366375/Activity_Company_Transparent_eooiec.svg" alt="The Activity Company">
+          <div class="partner-name">THE ACTIVITY COMPANY</div>
+          <div class="partner-byline">BY VISHAKA AGARWAL</div>
+        </div>
+      </div>
+      <div class="footer-brand">
+        <img src="https://res.cloudinary.com/dstoe6rmq/image/upload/v1796366281/Colorful_Kids_Entrepreneur_Logo_sionqq.svg" alt="KidsPreneur">
+        <p>ENCOURAGE THE ENTREPRENEUR IN YOUR KIDS.</p>
+        <small>25 DECEMBER 2026 · IDEAL GRAND, HOWRAH LAWN AREA</small>
+        <div class="fineprint">An initial expression of interest. Participation is not confirmed by submitting this form.</div>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      "use strict";
+      const ORGANISER = "918888766666";
+      const form = document.getElementById("interestForm");
+      const steps = [...document.querySelectorAll(".step")];
+      const progressSteps = [...document.querySelectorAll(".progress-step")];
+      const progressFill = document.getElementById("progressFill");
+      const formHead = document.getElementById("formHead");
+      const formBody = document.getElementById("formBody");
+      const handoff = document.getElementById("handoff");
+      const thankyou = document.getElementById("thankyou");
+      const toast = document.getElementById("toast");
+      let currentStep = 0;
+      let whatsappMessage = "";
+      let whatsappUrl = "";
+
+      const $ = id => document.getElementById(id);
+      const value = id => $(id).value.trim();
+      const selected = name => form.querySelector(`input[name="${name}"]:checked`)?.value || "";
+      const categories = () => [...document.querySelectorAll(".chip.selected")].map(el => el.dataset.category);
+
+      function notify(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(notify.timer);
+        notify.timer = setTimeout(() => toast.classList.remove("show"), 2800);
+      }
+      function showStep(index) {
+        currentStep = index;
+        steps.forEach((step, i) => step.classList.toggle("active", i === index));
+        progressSteps.forEach((step, i) => {
+          step.classList.toggle("active", i === Math.min(index, 2));
+          step.classList.toggle("done", i < index);
+          const num = step.querySelector(".num");
+          num.textContent = i < index ? "✓" : String(i + 1);
+        });
+        progressFill.style.width = (index === 3 ? 100 : ((index + 1) / 3) * 100) + "%";
+        formHead.style.display = index === 3 ? "none" : "";
+        formBody.scrollIntoView({behavior:"smooth",block:"start"});
+      }
+      function setError(fieldId, message) {
+        const field = $(fieldId);
+        field.classList.toggle("invalid", !!message);
+        const error = field.querySelector(".error");
+        if (error) error.textContent = message || "";
+      }
+      function cleanPhone(raw) {
+        let phone = raw.replace(/[\s()-]/g, "");
+        if (phone.startsWith("+91")) phone = phone.slice(3);
+        else if (phone.startsWith("91") && phone.length === 12) phone = phone.slice(2);
+        return phone;
+      }
+      function validateStep(index) {
+        let valid = true;
+        if (index === 0) {
+          const name = value("parentName");
+          const phone = cleanPhone(value("parentPhone"));
+          const email = value("parentEmail");
+          setError("parentNameField", name ? "" : "Please tell us your name.");
+          setError("phoneField", /^[6-9]\d{9}$/.test(phone) ? "" : "Please enter a valid 10-digit Indian mobile number.");
+          setError("emailField", !email || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "That email address doesn't look quite right.");
+          valid = !!name && /^[6-9]\d{9}$/.test(phone) && (!email || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+        } else if (index === 1) {
+          const child = value("childName");
+          setError("childNameField", child ? "" : "Please add your child's first name or nickname.");
+          const ageOk = !!selected("age");
+          const countOk = !!selected("childrenCount");
+          $("ageField").querySelector(".error").textContent = ageOk ? "" : "Please choose an age group.";
+          $("childrenCountField").querySelector(".error").textContent = countOk ? "" : "Please choose an option.";
+          valid = !!child && ageOk && countOk;
+        } else if (index === 2) {
+          const arrangementOk = !!selected("arrangement");
+          const interestOk = !!selected("stallInterest");
+          $("arrangementField").querySelector(".error").textContent = arrangementOk ? "" : "Please choose the option that best describes your plan.";
+          $("interestField").querySelector(".error").textContent = interestOk ? "" : "Please choose an interest level.";
+          valid = arrangementOk && interestOk;
+        }
+        if (!valid) {
+          const firstInvalid = document.querySelector(".field.invalid, fieldset .error:not(:empty)");
+          firstInvalid?.scrollIntoView({behavior:"smooth",block:"center"});
+        }
+        return valid;
+      }
+      function updateChoiceStyles() {
+        document.querySelectorAll(".choice").forEach(label => {
+          const input = label.querySelector("input");
+          label.classList.toggle("selected", !!input?.checked);
+        });
+      }
+      form.addEventListener("change", updateChoiceStyles);
+      document.querySelectorAll("[data-radio-group] input").forEach(input => input.addEventListener("change", updateChoiceStyles));
+
+      document.querySelectorAll("[data-next]").forEach(btn => btn.addEventListener("click", () => {
+        if (validateStep(currentStep)) showStep(currentStep + 1);
+      }));
+      document.querySelectorAll("[data-back]").forEach(btn => btn.addEventListener("click", () => showStep(Math.max(0, currentStep - 1))));
+      $("startBtn").addEventListener("click", () => $("questionnaire").scrollIntoView({behavior:"smooth"}));
+
+      document.querySelectorAll(".chip").forEach(chip => chip.addEventListener("click", () => {
+        chip.classList.toggle("selected");
+        $("otherField").hidden = !document.querySelector('.chip[data-category="Other"].selected');
+      }));
+
+      function buildReview() {
+        const cats = categories();
+        const other = value("otherCategory");
+        const categoryText = cats.length ? cats.join(", ") + (cats.includes("Other") && other ? ` (Other: ${other})` : "") : "None selected";
+        const email = value("parentEmail") || "Not Provided";
+        const extra = value("extraMessage") || "Not Provided";
+        const cards = [
+          ["PARENT DETAILS", [["Parent / Guardian", value("parentName")],["WhatsApp", value("parentPhone")],["Email", email]]],
+          ["CHILD DETAILS", [["Child's Name", value("childName")],["Age Group", selected("age")],["Children from Family", selected("childrenCount")]]],
+          ["PRODUCT PREFERENCES", [["Product Arrangement", selected("arrangement")],["Interested Categories", categoryText]]],
+          ["PARTICIPATION INTEREST", [["Stall Interest", selected("stallInterest")],["Additional Message", extra]]]
+        ];
+        $("reviewGrid").innerHTML = cards.map(([title, items]) => `
+          <div class="review-card"><h3>${escapeHtml(title)}</h3>
+          ${items.map(([k,v]) => `<div class="review-item"><strong>${escapeHtml(k)}:</strong> ${escapeHtml(v || "Not Provided")}</div>`).join("")}
+          </div>`).join("");
+      }
+      function escapeHtml(text) {
+        return String(text).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+      }
+      $("reviewBtn").addEventListener("click", () => {
+        if (!validateStep(2)) return;
+        buildReview();
+        showStep(3);
+      });
+
+      function buildWhatsAppMessage() {
+        const cats = categories();
+        const other = value("otherCategory");
+        const categoryText = cats.length ? cats.join(", ") + (cats.includes("Other") && other ? ` (Other: ${other})` : "") : "Not Provided";
+        return `KIDSPRENEUR – NEW EXPRESSION OF INTEREST
+
+Hello KidsPreneur Team!
+
+I'd love to explore the possibility of my child participating in KidsPreneur 2026.
+
+---
+
+PARENT / GUARDIAN DETAILS
+
+Name: ${value("parentName")}
+WhatsApp Number: ${value("parentPhone")}
+Email: ${value("parentEmail") || "Not Provided"}
+
+---
+
+LITTLE ENTREPRENEUR DETAILS
+
+Child's Name: ${value("childName")}
+Age Group: ${selected("age")}
+Number of Children: ${selected("childrenCount")}
+
+---
+
+BUSINESS / STALL INTEREST
+
+Product Arrangement:
+${selected("arrangement")}
+
+Interested Categories:
+${categoryText}
+
+Stall Interest:
+${selected("stallInterest")}
+
+Additional Message:
+${value("extraMessage") || "Not Provided"}
+
+---
+
+EVENT DETAILS
+
+Date: 25 December 2026
+Time: 11:00 AM – 5:00 PM
+Venue: Ideal Grand, Howrah Lawn Area
+
+---
+
+I understand that this is an initial expression of interest and not a confirmed stall booking.
+
+Looking forward to hearing from your team!`;
+      }
+      function openWhatsApp() {
+        if (!whatsappUrl) return;
+        // Open only in response to a direct user action; parent must press Send in WhatsApp.
+        window.location.href = whatsappUrl;
+      }
+      $("submitBtn").addEventListener("click", () => {
+        if (!validateStep(0) || !validateStep(1) || !validateStep(2)) {
+          const badStep = !validateStep(0) ? 0 : (!validateStep(1) ? 1 : 2);
+          showStep(badStep);
+          return;
+        }
+        if (!$("consent").checked) {
+          $("consentError").textContent = "Please tick the consent box before continuing.";
+          $("consent").focus();
+          return;
+        }
+        $("consentError").textContent = "";
+        whatsappMessage = buildWhatsAppMessage();
+        whatsappUrl = `https://wa.me/${ORGANISER}?text=${encodeURIComponent(whatsappMessage)}`;
+        formHead.style.display = "none";
+        formBody.style.display = "none";
+        handoff.classList.add("active");
+        handoff.scrollIntoView({behavior:"smooth",block:"center"});
+      });
+      $("openWhatsAppBtn").addEventListener("click", openWhatsApp);
+      $("retryWhatsAppBtn").addEventListener("click", openWhatsApp);
+      $("sentMessageBtn").addEventListener("click", () => {
+        handoff.classList.remove("active");
+        thankyou.classList.add("active");
+        thankyou.scrollIntoView({behavior:"smooth",block:"center"});
+      });
+      $("copyMessageBtn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(whatsappMessage);
+          notify("Message copied. Paste it into WhatsApp.");
+        } catch (e) {
+          const temp = document.createElement("textarea");
+          temp.value = whatsappMessage;
+          document.body.appendChild(temp); temp.select();
+          try { document.execCommand("copy"); notify("Message copied. Paste it into WhatsApp."); }
+          catch (_) { notify("Copy wasn't available. Please try selecting the message another way."); }
+          temp.remove();
+        }
+      });
+      $("editAfterHandoffBtn").addEventListener("click", () => {
+        handoff.classList.remove("active");
+        formHead.style.display = "";
+        formBody.style.display = "";
+        showStep(2);
+      });
+      form.addEventListener("submit", e => e.preventDefault());
+    })();
+  </script>
+</body>
+</html>
